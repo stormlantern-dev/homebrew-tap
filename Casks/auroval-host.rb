@@ -1,8 +1,8 @@
 # Generated from packaging/homebrew/auroval-host.rb.in in auroval/remote
 # by packaging/homebrew/casks.sh. Edit the template there, not this file.
 cask "auroval-host" do
-  version "0.1.0-alpha.10"
-  sha256 "eb6112a25e4732e0b804f907d15f1fe64a608b0819e8eee5464735bc21201b9a"
+  version "0.1.0-alpha.11"
+  sha256 "99ce16469f522381d046730874919795b6756f8442c932cef6341e2d0b83d535"
 
   url "https://github.com/auroval/remote/releases/download/v#{version}/auroval-host-#{version}-arm64-macos.tar.gz"
   name "Auroval host"
