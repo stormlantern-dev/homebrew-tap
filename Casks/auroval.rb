@@ -1,11 +1,11 @@
 # Generated from packaging/homebrew/auroval.rb.in in auroval/remote
 # by packaging/homebrew/casks.sh. Edit the template there, not this file.
 cask "auroval" do
-  version "0.1.0-alpha.10"
+  version "0.1.0-alpha.11"
 
   on_linux do
     on_intel do
-      sha256 "0b0cc17249d6c92c0332b175ceb619729865d879b4b1eceb634b08f3042aeea0"
+      sha256 "a6d868a22c976e9616c7f1018a15e6cbf6f83a65e8c71f06ff71cc52a06388d2"
       url "https://github.com/auroval/remote/releases/download/v#{version}/auroval-#{version}-x86_64-linux.tar.gz"
     end
   end
